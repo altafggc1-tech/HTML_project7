@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F0E4;
+}
+
+.cen {
+    text-align: center;
+    padding: 10px;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+        background-color: white;
+}
+
+ td {
+    border: 2px solid black;
+    padding: 40px;
+    text-align: center;
+}
+
+th {
+    background-color: #ddd;
+    border: 2px solid black;
+        text-align: center;
+        padding: 10px;
+}
+
+a {
+    text-decoration: underline;
+    color: blue;
+}
+
+a:hover {
+    color: red;
+}
+
+.footer {
+    text-align: center;
+    font-weight: bold;
+    border:2px solid black;
+    padding: 8px;
+    text-decoration: underline;
+}
